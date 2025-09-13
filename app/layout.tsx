@@ -5,14 +5,14 @@ import { Analytics } from "./components/analytics";
 
 export const metadata: Metadata = {
   title: {
-    default: "Mahabharata",
-    template: "%s | Mahabharata",
+    default: "Dharma AI",
+    template: "%s | Dharma AI",
   },
   description: "redisovering the power of bharat",
   openGraph: {
-    title: "Mahabharata",
-    description: "Mahabharata - redisovering the power of bharat",
-    url: "https://mahabharata.org",
+    title: "Dharma AI",
+    description: "Dharma AI - redisovering the power of bharat",
+    url: "https://dharma-ai.in",
     locale: "en-IN",
     type: "website",
   },

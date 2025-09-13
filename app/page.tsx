@@ -34,7 +34,7 @@ export default function Home() {
           <div className="flex items-center justify-between h-16">
             <div className="flex-shrink-0">
               <Link href="/" className="text-zinc-200 font-bold text-xl">
-                Mahabharata
+                Dharma AI
               </Link>
             </div>
             <div className="flex space-x-8">
@@ -59,7 +59,7 @@ export default function Home() {
           quantity={100}
         />
         <h1 className="py-3.5 px-0.5 z-10 text-4xl text-transparent duration-1000 bg-white cursor-default text-edge-outline animate-title font-display sm:text-6xl md:text-9xl whitespace-nowrap bg-clip-text ">
-          Mahabharata
+          Dharma AI
         </h1>
 
         <div className="w-full max-w-3xl px-4 mt-8 animate-fade-in">
@@ -97,7 +97,7 @@ export default function Home() {
               href="https://ved-ai.com"
               className="underline duration-500 hover:text-zinc-300"
             >
-              Mahabharata
+              Dharma AI
             </Link>{" "}
             Rediscovering the power of bharat
           </h2>
